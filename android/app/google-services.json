@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1045932474451",
+    "project_id": "signin-fdd84",
+    "storage_bucket": "signin-fdd84.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1045932474451:android:314f0ce455e809486286a6",
+        "android_client_info": {
+          "package_name": "com.humanityrn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1045932474451-0ebdmd61d7ep1tqvj27rs4ua6cpjagip.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.humanityrn",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "1045932474451-imb93npf4udoalf9s50aau723m4ekr3a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVHUzWxxBWoZzj4GwlzXZxS1ShDZxSy4Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1045932474451-imb93npf4udoalf9s50aau723m4ekr3a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

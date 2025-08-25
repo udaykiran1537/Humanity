@@ -1,3 +1,6 @@
 <resources>
     <string name="app_name">HumanityRN</string>
+    <string name="facebook_app_id">24400562016278409</string>
+    <string name="fb_login_protocol_scheme">fb24400562016278409</string>
+    <string name="facebook_client_token">ff699eab1daa0ee261415b61bb0e94e2</string>
 </resources>
